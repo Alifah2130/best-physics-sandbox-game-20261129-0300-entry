@@ -63,9 +63,11 @@ export function createControls(camera, canvas, onOrbitChange) {
     return hits.length > 0 ? hits[0] : null;
   }
 
-  function focusOn(point, dist) {
+  function focusOn(point, dist, newTheta, newPhi) {
     target.copy(point);
     if (dist) distance = dist;
+    if (newTheta !== undefined) theta = newTheta;
+    if (newPhi !== undefined) phi = newPhi;
     apply();
   }
 

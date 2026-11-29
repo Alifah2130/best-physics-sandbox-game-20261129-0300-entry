@@ -182,7 +182,7 @@ function frame(now) {
   }
   registry.syncMeshes();
   scene.renderer.render(scene.scene, scene.camera);
-  const mode = game.shotMode ? `Shot ${shotName}` : game.challenges.current === 'free' ? 'Free play' : game.challenges.current;
+  const mode = game.challenges.current === 'free' ? game.tools.tool : game.challenges.current;
   game.ui.setStats(registry.parts.size, registry.joints.length, game.score, bestScore(), Math.round(fpsEma), mode);
 }
 

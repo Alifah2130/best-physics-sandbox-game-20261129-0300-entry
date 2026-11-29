@@ -59,7 +59,7 @@ export function applyShot(game, name) {
     registry.add('ball', -7, 8, 2, 0, true);
     registry.add('crate', 7.5, 5.2, 1.5, 0, true);
     stepWorld(world, 42);
-    controls.focusOn({ x: 0, y: 4.5, z: 0 }, 24);
+    controls.focusOn({ x: 0, y: 4, z: 0 }, 11, 0.9, 1.28);
     tools.setTool('wrecker');
     return true;
   }
@@ -76,7 +76,7 @@ export function applyShot(game, name) {
     if (ball) ball.body.velocity.x = 3;
     registry.add('wheel', 4, 0.6, -2, 0, true);
     stepWorld(world, 30);
-    controls.focusOn({ x: 0, y: 3.5, z: 0 }, 20);
+    controls.focusOn({ x: 0, y: 3, z: 0 }, 9, 0.7, 1.25);
     tools.setTool('beam');
     return true;
   }
@@ -93,7 +93,7 @@ export function applyShot(game, name) {
       world.step(STEP);
       scene.stepParticles(STEP);
     }
-    controls.focusOn({ x: 0, y: 3, z: 0 }, 20);
+    controls.focusOn({ x: 0, y: 2.5, z: 0 }, 10, 0.8, 1.22);
     tools.setTool('bomb');
     return true;
   }
@@ -104,9 +104,9 @@ export function applyShot(game, name) {
     bridgeParts(game);
     const load = registry.add('load', 0, 7.5, 0, 0, true);
     if (load) load.body.velocity.y = -1;
-    vehicle(game, -9, 4.6, 4);
+    vehicle(game, -6, 4.6, 3);
     stepWorld(world, 110);
-    controls.focusOn({ x: 0, y: 4.5, z: 0 }, 24);
+    controls.focusOn({ x: 0, y: 4, z: 0 }, 12, 0.9, 1.28);
     tools.setTool('select');
     return true;
   }
