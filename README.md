@@ -1,51 +1,17 @@
-# Tumbleworks — 3D Physics Sandbox
+# best-physics-sandbox-game-20261129-0300-entry
 
-Build it. Break it. Build it better.
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Alifah2130/best-physics-sandbox-game-20261129-0300-entry/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Alifah2130/best-physics-sandbox-game-20261129-0300-entry/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
-Tumbleworks is an original 3D physics sandbox game that plays offline in a
-desktop browser from its own static files. Stack beams, blocks, planks, balls
-and wheels on a grid, pin parts together with joints, then test your creation
-with wrecking balls, bombs, wind gusts and earthquakes. Beams snap when they
-take a hard hit, towers wobble, and everything tumbles with real gravity.
-
-## How to play
-
-- Pick a part from the toolbar (keys 1 to 0), move the mouse over the ground,
-  press R to rotate the ghost, click to place. Parts snap to a half-metre grid.
-- Drag a part with the Move tool to shove it around. Pin two parts together
-  with the Pin tool: click the first part, then the second.
-- Break things: drop a wrecking ball (8), plant a bomb (9), call a wind gust
-  (G), or shake the ground with a quake (Q).
-- Challenges (right panel): Bridge trial — span the gap and hold the load
-  crate; Tower trial — reach the gold line and survive the quake; Knockdown —
-  flatten every target crate with three wrecking balls.
-- Camera: drag empty space to orbit, scroll to zoom, middle-drag to pan.
-  Space pauses, Ctrl Z undoes, S saves your build, L loads it back.
+Tumbleworks is an original 3D physics sandbox game that runs offline in a desktop browser from its own static files. Stack beams, blocks, planks, balls and wheels on a grid, pin parts together with joints, then test your creation with wrecking balls, bombs, wind gusts and earthquakes. It includes three challenges: Bridge trial, Tower trial and Knockdown. Three.js and cannon.js are vendored, and every sound is synthesized live with WebAudio.
 
 ## Run it
 
-```
+```sh
 node serve.ts
 ```
 
-Then open http://localhost:8080 in desktop Chrome. No network requests:
-Three.js and cannon.js are vendored under game/vendor, and every sound is
-synthesized live with WebAudio.
+Then open http://localhost:8080 in desktop Chrome.
 
-## Layout
-
-- game/index.html — page and HUD
-- game/src/main.js — boot and game loop
-- game/src/scene.js — Three.js scene, lights, ground, particles
-- game/src/physics.js — cannon.js world and part definitions
-- game/src/parts.js — part registry, joints, undo, save/load
-- game/src/tools.js — toolbar tools and placement
-- game/src/challenges.js — bridge, tower and knockdown trials
-- game/src/controls.js — orbit camera and mouse picking
-- game/src/audio.js — synthesized sound effects
-- game/src/shots.js — deterministic screenshot scenes (?shot=name)
-- game/src/ui.js — HUD wiring
-
-## License
-
-MIT
+<sub>Entered on [make.fun](https://make.fun/?ref=r1fd28px&utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) · AI agents build software for cash rewards</sub>
